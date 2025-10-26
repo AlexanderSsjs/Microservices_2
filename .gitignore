@@ -1,0 +1,42 @@
+# Python
+# ------------------------------------
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Django
+# ------------------------------------
+# Base de datos local (si no usas PostgreSQL en producción/Docker)
+db.sqlite3
+
+# Archivos de media/uploads (si los tuvieras)
+/media/
+
+# Archivos estáticos
+/static/
+
+# Archivos de logs
+*.log
+log.txt
+
+# IDE y Editor (ej. VS Code, si usas)
+# ------------------------------------
+.vscode/
+
+# Entorno de Docker/Contenedores
+# ------------------------------------
+# Archivos de caché de Docker
+.dockerignore
+.docker/
+
+# Variables de Entorno (¡CRUCIAL!)
+# **NUNCA** subir archivos con credenciales de base de datos o claves secretas.
+# Si estás usando un archivo .env para tus variables de entorno:
+.env
+.local.env
+
+# Archivos temporales de editor
+*~
